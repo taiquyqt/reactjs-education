@@ -253,7 +253,7 @@ const MaterialsPage: React.FC = () => {
 
   return (
     <div style={{ padding: 24 }}>
-      <Title level={2}>Material Management</Title>
+      <Title level={2}>Document Management</Title>
 
       <Row justify="space-between" align="middle" style={{ marginBottom: 16 }}>
         <Col>

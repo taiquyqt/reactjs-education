@@ -20,7 +20,7 @@ const QuizManagementPage = lazy(() => import("./pages/QuizManagementPage"));
 const AttendanceManagementPage = lazy(() => import("./pages/AttendanceManagementPage"));
 const ActivityLogPage = lazy(() => import("./pages/ActivityLogPage"));
 const SchedulePage = lazy(() => import("./pages/SchedulePage"));
-const MaterialsPage = lazy(() => import("./pages/MaterialsPage"));
+const MaterialsPage = lazy(() => import("./pages/DocumentPage"));
 const SubjectManagementPage = lazy(() => import("./pages/SubjectManagementPage"));
 
 const ProtectedRoute = () => {
@@ -51,7 +51,7 @@ const AppRoutes = () => (
             <Route path="/subjects" element={<SubjectManagementPage />} />
             <Route path="/classes" element={<ClassManagementPage />} />
             <Route path="/schedule" element={<SchedulePage />} />
-            <Route path="/materials" element={<MaterialsPage />} />
+            <Route path="/documents" element={<MaterialsPage />} />
             <Route path="/assignments" element={<AssignmentManagementPage />} />
             <Route path="/quizzes" element={<QuizManagementPage />} />
             <Route path="/submissions" element={<SubmissionManagementPage />} />

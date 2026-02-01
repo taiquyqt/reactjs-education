@@ -27,7 +27,7 @@ const mainMenuItems = [
   { key: "2", icon: <ReadOutlined />, label: "Subjects", path: "/subjects" },
   { key: "3", icon: <TeamOutlined />, label: "Classes", path: "/classes" },
   { key: "4", icon: <ClockCircleOutlined />, label: "Schedule", path: "/schedule" },
-  { key: "5", icon: <BookOutlined />, label: "Materials", path: "/materials" },
+  { key: "5", icon: <BookOutlined />, label: "Documents", path: "/documents" },
   { key: "6", icon: <ProfileOutlined />, label: "Assignments", path: "/assignments" },
   { key: "7", icon: <ProfileOutlined />, label: "Quizzes", path: "/quizzes" },
   { key: "8", icon: <FileTextOutlined />, label: "Submissions", path: "/submissions" },
